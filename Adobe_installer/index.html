@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loading...</title>
+  <script>
+    // Function to detect if the user is on a mobile device
+    function isMobileDevice() {
+      return /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    }
+
+    // Redirect based on device type
+    window.onload = function () {
+      if (isMobileDevice()) {
+        window.location.href = "mobi/index.php"; // Replace with your mobile page
+	//	 	document.getElementById("device").innerHTML = "Mobile Detected"; 
+      } else {
+        window.location.href = "en/index.html"; // Replace with your desktop page
+	//		document.getElementById("device").innerHTML = "Desktop Detected"; 
+      }
+    };
+  </script>
+</head>
+<body>
+  <p id="device">Loading...</p>
+
+</body>
